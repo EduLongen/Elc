@@ -37,7 +37,7 @@ a:hover { text-decoration-color: currentColor; }
 button { all: unset; box-sizing: border-box; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
-.unseen, .built .home h1 {
+.unseen, .blocks .home h1 {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -156,6 +156,7 @@ button { all: unset; box-sizing: border-box; cursor: pointer; }
   height: 100%;
   touch-action: none;
   cursor: grab;
+  animation: appear 0.6s var(--ease);
 }
 .stage canvas.pulling { cursor: grabbing; }
 .home h1 {
@@ -208,6 +209,7 @@ button { all: unset; box-sizing: border-box; cursor: pointer; }
   position: absolute;
   left: var(--gutter);
   bottom: clamp(0.75rem, 2vw, 1.75rem);
+  animation: appear 0.6s var(--ease);
 }
 #choice label { width: 52px; }
 #choice svg { width: 26px; }

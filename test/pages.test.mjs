@@ -34,6 +34,15 @@ test("the old blog addresses lead to the home page", () => {
   }
 });
 
+test("the front page hides its plain-text name before the first paint, and only brings it back if 3D fails", () => {
+  for (const out of ["index.html", "pt/index.html"]) {
+    const [head] = render(PAGES.find((p) => p.out === out)).split("<body");
+    assert.match(head, /<script>document\.documentElement\.classList\.add\("blocks"\)<\/script>/, out);
+    const [scene] = head.match(/<script[^>]*home\.js"[^>]*>/);
+    assert.match(scene, /onerror="document\.documentElement\.classList\.remove\('blocks'\)"/, out);
+  }
+});
+
 test("the not-found page works at any depth, so it uses no relative links", () => {
   const page = PAGES.find((p) => p.out === "404.html");
   assert.ok(page, "404.html is missing");

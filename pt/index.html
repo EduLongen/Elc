@@ -23,7 +23,11 @@
 <link rel="stylesheet" href="../assets/css/site.css">
 <script type="module" src="../assets/js/menu.js"></script>
 <meta name="theme-color" content="#ffffff">
-<script type="module" src="../assets/js/home.js"></script>
+<!-- The name is made of blocks. Its plain text is only seen without JavaScript, or if the blocks can't load. -->
+<script>document.documentElement.classList.add("blocks")</script>
+<link rel="modulepreload" href="../assets/vendor/three.js">
+<link rel="modulepreload" href="../assets/js/scene.js">
+<script type="module" src="../assets/js/home.js" onerror="document.documentElement.classList.remove('blocks')"></script>
 </head>
 <body class="home">
 <header class="bar">

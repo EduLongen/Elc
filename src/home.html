@@ -3,7 +3,11 @@
 <head>
 {{> head}}
 <meta name="theme-color" content="#ffffff">
-<script type="module" src="{{base}}assets/js/home.js"></script>
+<!-- The name is made of blocks. Its plain text is only seen without JavaScript, or if the blocks can't load. -->
+<script>document.documentElement.classList.add("blocks")</script>
+<link rel="modulepreload" href="{{base}}assets/vendor/three.js">
+<link rel="modulepreload" href="{{base}}assets/js/scene.js">
+<script type="module" src="{{base}}assets/js/home.js" onerror="document.documentElement.classList.remove('blocks')"></script>
 </head>
 <body class="home">
 {{> bar}}

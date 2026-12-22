@@ -42,7 +42,6 @@ try {
     },
     onLand: sound.play,
   });
-  document.documentElement.classList.add("built");
   choice.hidden = shoot.hidden = false;
   setTimeout(() => (hint.hidden = shots > 0), HINT_AFTER);
 
@@ -66,6 +65,7 @@ try {
     scene.nudge(...step);
   });
 } catch (error) {
-  // No WebGL: the name stays as plain text.
+  // No WebGL: show the name as plain text.
+  document.documentElement.classList.remove("blocks");
   console.warn("The block scene could not start:", error);
 }
