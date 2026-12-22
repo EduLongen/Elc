@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="{{base}}assets/js/work.js"></script>
+</head>
+<body>
+{{> bar}}
+<main>
+  <h1>{{page.heading}}</h1>
+
+  <section>
+    <h2>{{page.what.title}}</h2>
+    <p>{{page.what.text}}</p>
+  </section>
+  <section>
+    <h2>{{page.tools.title}}</h2>
+    <p>{{page.tools.text}}</p>
+  </section>
+  <section>
+    <h2>{{page.contact.title}}</h2>
+    <div>
+      <p>{{page.contact.text}} <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn</a>.</p>
+      <p id="overlap">{{page.contact.zone}}</p>
+    </div>
+  </section>
+</main>
+<script type="application/json" id="strings">{{{strings}}}</script>
+</body>
+</html>

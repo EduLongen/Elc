@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduardo Longen Corrêa, desenvolvimento full-stack</title>
+<meta name="description" content="Desenvolvimento full-stack em Toledo, Paraná, com Ruby on Rails, Angular e Java. Tem uma catapulta.">
+<link rel="canonical" href="https://eduardolongen.vercel.app/pt/">
+<link rel="alternate" hreflang="en" href="https://eduardolongen.vercel.app/">
+<link rel="alternate" hreflang="pt" href="https://eduardolongen.vercel.app/pt/">
+<link rel="alternate" hreflang="x-default" href="https://eduardolongen.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eduardo Longen Corrêa, desenvolvimento full-stack">
+<meta property="og:description" content="Desenvolvimento full-stack em Toledo, Paraná, com Ruby on Rails, Angular e Java. Tem uma catapulta.">
+<meta property="og:url" content="https://eduardolongen.vercel.app/pt/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://eduardolongen.vercel.app/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O nome Eduardo Longen feito de blocos escuros, com uma pequena catapulta e uma bola azul apontadas para ele.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="module" src="../assets/js/menu.js"></script>
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="../assets/js/home.js"></script>
+</head>
+<body class="home">
+<header class="bar">
+  <a class="name" href="./">Eduardo Longen Corrêa</a>
+  <button class="menu-open" type="button" aria-haspopup="dialog" aria-label="Abrir menu" hidden><i></i><i></i></button>
+  <noscript><a href="portfolio.html">Portfólio</a> <a href="work.html">Trabalho</a> <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn</a></noscript>
+</header>
+
+<dialog class="menu" aria-label="Menu">
+  <div class="menu-top">
+    <a href="../" hreflang="en" lang="en">English</a>
+    <button class="menu-close" type="button" aria-label="Fechar menu" autofocus><i></i><i></i></button>
+  </div>
+  <nav>
+    <div>
+      <a href="portfolio.html">Portfólio.</a>
+      <a href="work.html">Trabalho.</a>
+    </div>
+    <div>
+      <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn.</a>
+      <a href="https://github.com/EduLongen">GitHub.</a>
+    </div>
+  </nav>
+</dialog>
+<main class="stage">
+  <button id="sound" type="button" aria-pressed="true" aria-label="Som" title="Som" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3L11.5 18V6L7 9.5z"/><path class="on" d="M15 9.2a4 4 0 0 1 0 5.6M17.6 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="off" d="m15.5 9.7 4.6 4.6m0-4.6-4.6 4.6"/></svg>
+  </button>
+  <h1>Eduardo Longen<span> Corrêa</span></h1>
+  <p id="role" aria-live="polite">Desenvolvimento full-stack.</p>
+  <p id="hint" aria-hidden="true" hidden>Puxe para trás e solte</p>
+  <fieldset id="choice" class="switch" hidden>
+    <legend class="unseen">Atirar com</legend>
+    <label title="Catapulta">
+      <input class="unseen" type="radio" name="weapon" value="catapult" autocomplete="off" checked>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 15h17M14.5 15 7.4 7.4M14.5 15l3-7"/><circle cx="7.5" cy="18.5" r="2.2"/><circle cx="16.5" cy="18.5" r="2.2"/><circle class="full" cx="5.8" cy="5.8" r="2.6"/></svg>
+      <span class="unseen">Catapulta</span>
+    </label>
+    <label title="Estilingue">
+      <input class="unseen" type="radio" name="weapon" value="slingshot" autocomplete="off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 4.5V8a6.5 6.5 0 0 0 13 0V4.5M12 14.5V21M5.5 6.5h13"/><circle class="full" cx="12" cy="6.5" r="2.6"/></svg>
+      <span class="unseen">Estilingue</span>
+    </label>
+  </fieldset>
+  <button id="shoot" type="button" aria-describedby="how" hidden>Atirar</button>
+  <span id="how" class="unseen">Mova a mira com as setas do teclado e aperte Enter para atirar no nome.</span>
+</main>
+<script type="application/json" id="strings">{"roles":["Desenvolvimento full-stack.","Ruby on Rails.","Angular.","Java."],"hint":"Puxe para trás e solte"}</script>
+</body>
+</html>

@@ -1,182 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
-	<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-
-	<a  href="https://icons8.com/icon/ZMFmFsekpKfY/rubi-sobre-trilhos">
-		<a  href="https://icons8.com/icon/22183/linguagem-de-programação-ruby">
-		<a  href="https://icons8.com/icon/39854/javascript">
-		<a  href="https://icons8.com/icon/36440/postgreesql">
-		<a  href="https://icons8.com/icon/10246/html">
-		<a  href="https://icons8.com/icon/10236/css">
-
-	<script src="script.js"></script>
-
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400&display=swap" rel="stylesheet">
-
-	<link rel="stylesheet" href="style.css">
-    
-    <title>ELC blog</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio, Eduardo Longen Corrêa</title>
+<meta name="description" content="Map Master, Cali and other projects by Eduardo Longen Corrêa, full-stack developer.">
+<link rel="canonical" href="https://eduardolongen.vercel.app/portfolio.html">
+<link rel="alternate" hreflang="en" href="https://eduardolongen.vercel.app/portfolio.html">
+<link rel="alternate" hreflang="pt" href="https://eduardolongen.vercel.app/pt/portfolio.html">
+<link rel="alternate" hreflang="x-default" href="https://eduardolongen.vercel.app/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio, Eduardo Longen Corrêa">
+<meta property="og:description" content="Map Master, Cali and other projects by Eduardo Longen Corrêa, full-stack developer.">
+<meta property="og:url" content="https://eduardolongen.vercel.app/portfolio.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://eduardolongen.vercel.app/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Eduardo Longen built from dark blocks, with a small catapult and a blue ball aimed at it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="module" src="assets/js/menu.js"></script>
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="assets/js/portfolio.js"></script>
 </head>
 <body>
-  <header class="sticky-top">
-    <nav class="navbar navbar-expand-lg">
+<header class="bar">
+  <a class="name" href="./">Eduardo Longen Corrêa</a>
+  <button class="menu-open" type="button" aria-haspopup="dialog" aria-label="Open menu" hidden><i></i><i></i></button>
+  <noscript><a href="portfolio.html">Portfolio</a> <a href="work.html">Work</a> <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn</a></noscript>
+</header>
 
-			<a class="navbar-brand" href="index.html">Eduardo Longen Corrêa</a>
+<dialog class="menu" aria-label="Menu">
+  <div class="menu-top">
+    <a href="pt/portfolio.html" hreflang="pt" lang="pt">Português</a>
+    <button class="menu-close" type="button" aria-label="Close menu" autofocus><i></i><i></i></button>
+  </div>
+  <nav>
+    <div>
+      <a href="portfolio.html">Portfolio.</a>
+      <a href="work.html">Work.</a>
+    </div>
+    <div>
+      <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn.</a>
+      <a href="https://github.com/EduLongen">GitHub.</a>
+    </div>
+  </nav>
+</dialog>
+<main>
+  <h1>Portfolio</h1>
 
-  			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-  			  <span class="navbar-toggler-icon"></span>
-  			</button>
+  <article>
+    <h2>Map Master</h2>
+    <div>
+      <p>A virtual tabletop where role-playing groups play whole campaigns online. It turns a picture of a floor plan into a working map, and everyone at the table sees it live. The server decides what each player can see, so an enemy out of sight is never sent to their browser.</p>
+      <p class="small">React, TypeScript, Konva, Node, Socket.IO, PostgreSQL, Docker. Unit and end-to-end tests run on every push.<br>Private code</p>
+    </div>
+    <figure class="demo" id="map" hidden>
+      <div class="map" role="img" aria-label="Floor plan of a lighthouse cottage: a hall, a bedroom, a large room and a round tower."></div>
+      <figcaption>
+        <button class="pill" type="button">Find the walls</button>
+        <fieldset class="switch" hidden>
+          <legend class="unseen">See the map as</legend>
+          <label><input class="unseen" type="radio" name="view" value="player" autocomplete="off" checked>Player</label>
+          <label><input class="unseen" type="radio" name="view" value="gm" autocomplete="off">Game master</label>
+        </fieldset>
+        <p role="status">This is only a picture. It doesn’t know what a wall is.</p>
+        <p class="small help">Map Master has read this drawing. The button replays what it found.</p>
+      </figcaption>
+    </figure>
+    <figure class="compare" id="sides">
+      <div class="sides">
+        <img src="assets/img/map-master-gm.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="The game master’s screen in Map Master: the whole lighthouse with every room, enemy and handwritten note, the combat order on top, and the chat with a secret dice roll.">
+        <img src="assets/img/map-master-player.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="The player’s screen at the same moment: only the hall and what shows through two open doors. The rest is dark, and the secret roll is missing from the chat.">
+      </div>
+      <figcaption>
+        <strong>Game master</strong>
+        <strong>Player</strong>
+        <p>The real app, two screens, the same moment. The player isn’t sent the hidden enemies, the handwritten notes or the secret roll.</p>
+      </figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Map editor</dt><dd>14 terrains and 18 props to draw with, plus free-form walls, doors and windows.</dd></div>
+      <div><dt>Character sheets</dt><dd>Imported from a spreadsheet, edited within the game’s rules, and rolled straight from the sheet.</dd></div>
+      <div><dt>Combat</dt><dd>Puts everyone in order and shows whose turn it is, without giving away a hidden enemy.</dd></div>
+      <div><dt>Dice</dt><dd>3D dice that land on everyone’s screen. The game master can also roll in secret.</dd></div>
+      <div><dt>Handouts</dt><dd>A letter or a portrait, shown to the whole table or to one player only.</dd></div>
+      <div><dt>Stairs</dt><dd>Step on them and you’re on another floor. Your screen follows.</dd></div>
+    </dl>
+  </article>
 
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          	<li class="nav-item active">
-             	<a class="nav-link" href="portfolio.html">Portfolio</a>
-          	</li>
-           	<li class="nav-item active">
-              <a class="nav-link" href="blog.html">Blog</a>
-            </li>
-            <li class="nav-item active">
-            	<a class="nav-link" href="https://github.com/EduLongen">Github</a>
-            </li>
-						<li class="nav-item active">
-            	<a class="nav-link" href="https://gitlab.com/EduLongen">Gitlab</a>
-            </li>
-            <li class="nav-item active">
-            	<a class="nav-link" href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">Linkedin</a>
-            </li>
-          </ul>
-
-					<button type="button" class="btn btn-secondary" data-bs-container="body" 
-						data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="Bottom popover">
-						Login
-					</button>    
+  <article>
+    <h2>Cali</h2>
+    <div>
+      <p>A calendar that brings several Google accounts and your own events together in one place. Events can repeat, skip a single day and remind you by email, and Cali warns you when two of them overlap.</p>
+      <p class="small">Rails 8, Hotwire, Tailwind CSS, PostgreSQL, Sidekiq, Redis. Tests and security scans run on every push.<br>Private code</p>
+    </div>
+    <figure class="demo" id="cali" hidden>
+      <div class="week" role="group" aria-label="Calendar, Monday to Friday"><div class="week-grid"></div></div>
+      <figcaption>
+        <fieldset class="switch">
+          <legend class="unseen">Week</legend>
+          <label><input class="unseen" type="radio" name="week" value="0" autocomplete="off" checked>This week</label>
+          <label><input class="unseen" type="radio" name="week" value="1" autocomplete="off">Next week</label>
+        </fieldset>
+        <div class="tools">
+          <strong class="chosen"></strong>
+          <label>Repeats
+            <select autocomplete="off">
+              <option value="0">Never</option>
+              <option value="1">Every day</option>
+              <option value="2">Every 2 days</option>
+              <option value="7">Every week</option>
+            </select>
+          </label>
+          <button class="remove link" type="button" hidden></button>
         </div>
-    </nav>
-  </header>
+        <p role="status"></p>
+        <p class="small">Make the team call repeat every day and look at Wednesday. Then choose that day and remove only it. <button class="again link" type="button">Start over</button></p>
+      </figcaption>
+    </figure>
+    <figure class="screen">
+      <img src="assets/img/cali-month.webp" width="2000" height="1219" loading="lazy" alt="Cali’s month view for December 2026. Events from four calendars fill the days, among them a weekly team meeting, a weekly guitar lesson and a three-day design fair.">
+      <figcaption class="small">The real app, with invented events. Its interface is in Portuguese. Each shade is a different calendar, and two of them come from Google.</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Google accounts</dt><dd>Connect more than one. Each gets its own calendar, updated every 15 minutes.</dd></div>
+      <div><dt>Email reminders</dt><dd>From ten minutes to a day before an event starts.</dd></div>
+      <div><dt>Security</dt><dd>Google tokens are stored encrypted, sign-in attempts are limited and sensitive actions are logged.</dd></div>
+    </dl>
+  </article>
 
-	<main>
+  <article>
+    <h2>Biopark stock control</h2>
+    <div>
+      <p>Biopark Educação needed to know which equipment was free, which was on loan, where it was and who had it. Our team checked the screens and the database model with them as a Figma prototype, then built the system.</p>
+      <p class="small">Java, Spring, MySQL, JavaScript<br>Team project. <a href="https://gitlab.com/grupo01ads3/controledeestoque">Code on GitLab</a></p>
+    </div>
+    <div class="pair">
+      <figure>
+        <img src="assets/img/biopark-prototype.webp" width="1360" height="704" loading="lazy" alt="Prototype of the inventory screen: a table of lab equipment showing where each item is and whether it is on loan.">
+        <figcaption class="small">The Figma prototype</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/biopark-built.webp" width="1360" height="704" loading="lazy" alt="The finished inventory screen: the same table, with buttons to import items and export a spreadsheet.">
+        <figcaption class="small">The system we built</figcaption>
+      </figure>
+    </div>
+  </article>
 
-		<div class="about">
-			<div class="about-inner">
-				<h1 class="welcome-tittle">Eduardo's Tech Odyssey</h1>
-				<p class="welcome">Welcome to my portfolio!</p>
-				<p class="welcome">Explore a collection of my creative projects and skills, and feel free to reach out for collaborations or inquiries.</p>
-			</div>
-		</div>
+  <article>
+    <h2>Reserva Cênica</h2>
+    <div>
+      <p>A theatre booking program. Sold seats live in a binary tree, so finding one takes only a few checks, as long as the tree stays balanced.</p>
+      <p class="small">C</p>
+    </div>
+    <figure class="demo" id="reserva" hidden>
+      <div class="hall">
+        <div class="seats" role="group" aria-label="Theatre seats"></div>
+        <p class="front small" aria-hidden="true">Stage</p>
+      </div>
+      <div class="tree"></div>
+      <figcaption>
+        <p role="status"></p>
+        <button class="balance pill" type="button">Balance the tree</button>
+        <p class="small">Choose a free seat to sell it, or a sold one to find it again. <button class="again link" type="button">Start over</button></p>
+      </figcaption>
+    </figure>
+  </article>
 
-		<div class="space-line"></div>
-
-		<div class="parent">
-			<div class="div1"> 
-				<div class="card" style="width: fit-content;">
-					<a href="https://gitlab.com/grupo01ads3/controledeestoque">
-						<img src="inventario.png" class="card-img-top" alt="Odinbook">
-					</a>
-					<div class="card-body">
-						<p class="card-text">Website created to provide a complete solution for managing equipment and tools used at Biopark Education. It allows the Biopark Education team to track which equipment is available, which is in use, where it is being used, and who has checked it out.</p>
-						<div class="language-symbol">
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/java-coffee-cup-logo--v1.png" alt="java-coffee-cup-logo--v1"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/javascript.png" alt="javascript"/>
-							<img class="symbol" src="spring.png" alt="spring-logo"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/mysql.png" alt="mysql"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/html.png" alt="html"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/css.png" alt="css"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/gitlab.png" alt="gitlab"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/git.png" alt="git"/>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="div2"> 
-				<div class="card" style="width: fit-content;">
-					<a href="https://github.com/EduLongen/Odinbook">
-						<img src="odinbook.jpeg" class="card-img-top" alt="Odinbook">
-					</a>
-					<div class="card-body">
-						<p class="card-text">A social media website, Odinbook, focusing on core user functionality. The project involved building features such as user authentication, follow requests, post creation, liking posts, commenting on posts, and user profiles.</p>
-						<div class="language-symbol">
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/ruby-programming-language.png" alt="ruby-programming-language"/>
-							<img class="symbol" src="https://img.icons8.com/windows/64/ruby-on-rails.png" alt="ruby-on-rails"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/javascript.png" alt="javascript"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/postgreesql.png" alt="postgreesql"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/html.png" alt="html"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/css.png" alt="css"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/github.png" alt="github"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/git.png" alt="git"/>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="div3"> 
-				<div class="card" style="width: fit-content;">
-					<a href="https://github.com/EduLongen/Centro_de_linguas_bpkedu">
-						<img src="centrodelinguas.jpeg" class="card-img-top" alt="Centro de Linguas">
-					</a>
-					<div class="card-body">
-						<p class="card-text">Backend infrastructure for a dynamic landing page using Node.js, Sanity, and Vercel. Features include displaying offered languages, professors' profiles, etc. Admin can update and add new information through the Sanity content management system.</p>
-						<div class="language-symbol">
-							<img class="symbol" src="https://img.icons8.com/windows/64/nodejs.png" alt="nodejs"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/html.png" alt="html"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/javascript.png" alt="javascript"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/css.png" alt="css"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/github.png" alt="github"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/git.png" alt="git"/>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="div4"> 
-				<div class="card" style="width: fit-content;">
-					<a href="https://github.com/EduLongen/">
-						<img src="inventory.png" class="card-img-top" alt="InventoryKeeper">
-					</a>
-					<div class="card-body">
-						<p class="card-text">A Figma prototype with database model in Mysql for a inventory management website. Track items while managing them with CRUD functionalities. The system requirements, interface, and database model were validated by the user Biopark Educação.</p>
-						<div class="language-symbol">
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/mysql.png" alt="mysql"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/java-coffee-cup-logo--v1.png" alt="java-coffee-cup-logo--v1"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/figma--v1.png" alt="figma--v1"/>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="div5"> 
-				<div class="card" style="width: fit-content;">
-					<a href="https://github.com/EduLongen/ReservaCenica">
-						<img src="reserva.png" class="card-img-top" alt="Reserva Cênica">
-					</a>
-					<div class="card-body">
-						<p class="card-text">
-							A Theater Booking System to keep reservations organized. The user can easily search, add, remove, and update seat sales. It uses a balanced binary tree to store sales, with each node key representing a sold seat number.</p>
-						<div class="language-symbol">
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/c.png" alt="c"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/github.png" alt="github"/>
-							<img class="symbol" src="https://img.icons8.com/ios-filled/50/git.png" alt="git"/>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-	</main>
-
-	<footer>
-		<div class="footer-container">
-		</div>
-		<div class="footer-text-container">
-			<p>Eduardo Longen Corrêa © 2024</p>
-			<a class="footer-text-container" href="https://icons8.com/icon/2oqQYJZ9YJ5e/arrow">Icons by Icons8</a>
-		</div>
-	</footer>
-
+  <article>
+    <h2><a href="https://github.com/EduLongen/Odinbook">Odinbook</a></h2>
+    <div>
+      <p>A small social network with posts, likes, comments and friend requests.</p>
+      <p class="small">Ruby on Rails, PostgreSQL</p>
+    </div>
+  </article>
+</main>
+<script type="application/json" id="strings">{"map":{"board":"Map. The arrow keys move you. Enter opens or closes the door beside you.","found":"Found: the walls, {doors} doors and {windows} windows.","help":"Open the door to the right of the blue token, then drag the token through it. The arrow keys and Enter work too.","enemies":["Goblin","Wolf","Ogre"],"none":"There are {all} enemies on this map. Map Master would send you none of them.","some":"Map Master would send you {n} of the {all} enemies: {names}.","opened":"Door open.","closed":"Door closed.","blocked":"You can’t go that way.","nodoor":"No door beside you.","gm":"The game master gets all {all}. The bright area is what the player sees."},"sides":{"line":"How much of the game master’s screen to show","shown":"{n}% game master"},"cali":{"events":{"call":"Team call","dentist":"Dentist","guitar":"Guitar"},"event":"{name}, {day}, {from} to {to}","remove":"Remove {day} only","once":"{name} happens once, on {day}.","series":"{name} happens {often}.","except":"{name} happens {often}, except this {days}. The rest of the series stays.","often":{"1":"every day","2":"every 2 days","7":"every week"},"overlaps":"Overlaps another event","clash":"{name} overlaps {other} on {days}. Cali warns you, but the choice is yours."},"reserva":{"free":"Seat {seat}, free. Sell it","sold":"Seat {seat}, sold. Find it","one":"Finding seat {seat} takes 1 check.","many":"Finding seat {seat} takes {n} checks.","better":"In a balanced tree it would take {best}."}}</script>
 </body>
 </html>

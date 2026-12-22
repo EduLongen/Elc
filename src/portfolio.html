@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="{{base}}assets/js/portfolio.js"></script>
+</head>
+<body>
+{{> bar}}
+<main>
+  <h1>{{page.heading}}</h1>
+
+  <article>
+    <h2>Map Master</h2>
+    <div>
+      <p>{{page.map.text}}</p>
+      <p class="small">{{page.map.stack}}<br>{{page.private}}</p>
+    </div>
+    <figure class="demo" id="map" hidden>
+      <div class="map" role="img" aria-label="{{page.map.picture}}"></div>
+      <figcaption>
+        <button class="pill" type="button">{{page.map.find}}</button>
+        <fieldset class="switch" hidden>
+          <legend class="unseen">{{page.map.view}}</legend>
+          <label><input class="unseen" type="radio" name="view" value="player" autocomplete="off" checked>{{page.map.player}}</label>
+          <label><input class="unseen" type="radio" name="view" value="gm" autocomplete="off">{{page.map.gm}}</label>
+        </fieldset>
+        <p role="status">{{page.map.before}}</p>
+        <p class="small help">{{page.map.replay}}</p>
+      </figcaption>
+    </figure>
+    <figure class="compare" id="sides">
+      <div class="sides">
+        <img src="{{base}}assets/img/map-master-gm.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="{{page.map.gmAlt}}">
+        <img src="{{base}}assets/img/map-master-player.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="{{page.map.playerAlt}}">
+      </div>
+      <figcaption>
+        <strong>{{page.map.gm}}</strong>
+        <strong>{{page.map.player}}</strong>
+        <p>{{page.map.sides}}</p>
+      </figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>{{page.map.facts.editor.name}}</dt><dd>{{page.map.facts.editor.text}}</dd></div>
+      <div><dt>{{page.map.facts.sheets.name}}</dt><dd>{{page.map.facts.sheets.text}}</dd></div>
+      <div><dt>{{page.map.facts.combat.name}}</dt><dd>{{page.map.facts.combat.text}}</dd></div>
+      <div><dt>{{page.map.facts.dice.name}}</dt><dd>{{page.map.facts.dice.text}}</dd></div>
+      <div><dt>{{page.map.facts.handouts.name}}</dt><dd>{{page.map.facts.handouts.text}}</dd></div>
+      <div><dt>{{page.map.facts.floors.name}}</dt><dd>{{page.map.facts.floors.text}}</dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <h2>Cali</h2>
+    <div>
+      <p>{{page.cali.text}}</p>
+      <p class="small">{{page.cali.stack}}<br>{{page.private}}</p>
+    </div>
+    <figure class="demo" id="cali" hidden>
+      <div class="week" role="group" aria-label="{{page.cali.board}}"><div class="week-grid"></div></div>
+      <figcaption>
+        <fieldset class="switch">
+          <legend class="unseen">{{page.cali.week}}</legend>
+          <label><input class="unseen" type="radio" name="week" value="0" autocomplete="off" checked>{{page.cali.this}}</label>
+          <label><input class="unseen" type="radio" name="week" value="1" autocomplete="off">{{page.cali.next}}</label>
+        </fieldset>
+        <div class="tools">
+          <strong class="chosen"></strong>
+          <label>{{page.cali.repeat}}
+            <select autocomplete="off">
+              <option value="0">{{page.cali.never}}</option>
+              <option value="1">{{page.cali.daily}}</option>
+              <option value="2">{{page.cali.second}}</option>
+              <option value="7">{{page.cali.weekly}}</option>
+            </select>
+          </label>
+          <button class="remove link" type="button" hidden></button>
+        </div>
+        <p role="status"></p>
+        <p class="small">{{page.cali.help}} <button class="again link" type="button">{{page.again}}</button></p>
+      </figcaption>
+    </figure>
+    <figure class="screen">
+      <img src="{{base}}assets/img/cali-month.webp" width="2000" height="1219" loading="lazy" alt="{{page.cali.monthAlt}}">
+      <figcaption class="small">{{page.cali.month}}</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>{{page.cali.facts.google.name}}</dt><dd>{{page.cali.facts.google.text}}</dd></div>
+      <div><dt>{{page.cali.facts.reminders.name}}</dt><dd>{{page.cali.facts.reminders.text}}</dd></div>
+      <div><dt>{{page.cali.facts.security.name}}</dt><dd>{{page.cali.facts.security.text}}</dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <h2>{{page.biopark.title}}</h2>
+    <div>
+      <p>{{page.biopark.text}}</p>
+      <p class="small">{{page.biopark.stack}}<br>{{page.biopark.note}}. <a href="https://gitlab.com/grupo01ads3/controledeestoque">{{page.biopark.link}}</a></p>
+    </div>
+    <div class="pair">
+      <figure>
+        <img src="{{base}}assets/img/biopark-prototype.webp" width="1360" height="704" loading="lazy" alt="{{page.biopark.prototypeAlt}}">
+        <figcaption class="small">{{page.biopark.prototype}}</figcaption>
+      </figure>
+      <figure>
+        <img src="{{base}}assets/img/biopark-built.webp" width="1360" height="704" loading="lazy" alt="{{page.biopark.builtAlt}}">
+        <figcaption class="small">{{page.biopark.built}}</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article>
+    <h2>Reserva Cênica</h2>
+    <div>
+      <p>{{page.reserva.text}}</p>
+      <p class="small">{{page.reserva.stack}}</p>
+    </div>
+    <figure class="demo" id="reserva" hidden>
+      <div class="hall">
+        <div class="seats" role="group" aria-label="{{page.reserva.board}}"></div>
+        <p class="front small" aria-hidden="true">{{page.reserva.front}}</p>
+      </div>
+      <div class="tree"></div>
+      <figcaption>
+        <p role="status"></p>
+        <button class="balance pill" type="button">{{page.reserva.balance}}</button>
+        <p class="small">{{page.reserva.help}} <button class="again link" type="button">{{page.again}}</button></p>
+      </figcaption>
+    </figure>
+  </article>
+
+  <article>
+    <h2><a href="https://github.com/EduLongen/Odinbook">Odinbook</a></h2>
+    <div>
+      <p>{{page.odinbook.text}}</p>
+      <p class="small">{{page.odinbook.stack}}</p>
+    </div>
+  </article>
+</main>
+<script type="application/json" id="strings">{{{strings}}}</script>
+</body>
+</html>

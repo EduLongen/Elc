@@ -1,0 +1,208 @@
+{
+  "lang": "en",
+  "ogLocale": "en_US",
+  "otherLang": "pt",
+  "otherName": "Português",
+  "shareAlt": "The name Eduardo Longen built from dark blocks, with a small catapult and a blue ball aimed at it.",
+  "menu": {
+    "label": "Menu",
+    "open": "Open menu",
+    "close": "Close menu",
+    "portfolio": "Portfolio",
+    "work": "Work"
+  },
+  "home": {
+    "title": "Eduardo Longen Corrêa, full-stack developer",
+    "description": "Full-stack developer in Toledo, Brazil, working with Ruby on Rails, Angular and Java. There is a catapult.",
+    "role": "Full-stack developer.",
+    "how": "Move the aim with the arrow keys, then press Enter to shoot at the name.",
+    "sound": "Sound",
+    "choice": "Shoot with",
+    "catapult": "Catapult",
+    "slingshot": "Slingshot",
+    "shoot": "Shoot",
+    "strings": {
+      "roles": [
+        "Full-stack developer.",
+        "Ruby on Rails.",
+        "Angular.",
+        "Java."
+      ],
+      "hint": "Pull back and let go"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio, Eduardo Longen Corrêa",
+    "description": "Map Master, Cali and other projects by Eduardo Longen Corrêa, full-stack developer.",
+    "heading": "Portfolio",
+    "private": "Private code",
+    "map": {
+      "text": "A virtual tabletop where role-playing groups play whole campaigns online. It turns a picture of a floor plan into a working map, and everyone at the table sees it live. The server decides what each player can see, so an enemy out of sight is never sent to their browser.",
+      "stack": "React, TypeScript, Konva, Node, Socket.IO, PostgreSQL, Docker. Unit and end-to-end tests run on every push.",
+      "picture": "Floor plan of a lighthouse cottage: a hall, a bedroom, a large room and a round tower.",
+      "find": "Find the walls",
+      "before": "This is only a picture. It doesn’t know what a wall is.",
+      "replay": "Map Master has read this drawing. The button replays what it found.",
+      "view": "See the map as",
+      "player": "Player",
+      "gm": "Game master",
+      "gmAlt": "The game master’s screen in Map Master: the whole lighthouse with every room, enemy and handwritten note, the combat order on top, and the chat with a secret dice roll.",
+      "playerAlt": "The player’s screen at the same moment: only the hall and what shows through two open doors. The rest is dark, and the secret roll is missing from the chat.",
+      "sides": "The real app, two screens, the same moment. The player isn’t sent the hidden enemies, the handwritten notes or the secret roll.",
+      "facts": {
+        "editor": {
+          "name": "Map editor",
+          "text": "14 terrains and 18 props to draw with, plus free-form walls, doors and windows."
+        },
+        "sheets": {
+          "name": "Character sheets",
+          "text": "Imported from a spreadsheet, edited within the game’s rules, and rolled straight from the sheet."
+        },
+        "combat": {
+          "name": "Combat",
+          "text": "Puts everyone in order and shows whose turn it is, without giving away a hidden enemy."
+        },
+        "dice": {
+          "name": "Dice",
+          "text": "3D dice that land on everyone’s screen. The game master can also roll in secret."
+        },
+        "handouts": {
+          "name": "Handouts",
+          "text": "A letter or a portrait, shown to the whole table or to one player only."
+        },
+        "floors": {
+          "name": "Stairs",
+          "text": "Step on them and you’re on another floor. Your screen follows."
+        }
+      }
+    },
+    "cali": {
+      "text": "A calendar that brings several Google accounts and your own events together in one place. Events can repeat, skip a single day and remind you by email, and Cali warns you when two of them overlap.",
+      "stack": "Rails 8, Hotwire, Tailwind CSS, PostgreSQL, Sidekiq, Redis. Tests and security scans run on every push.",
+      "board": "Calendar, Monday to Friday",
+      "week": "Week",
+      "this": "This week",
+      "next": "Next week",
+      "repeat": "Repeats",
+      "never": "Never",
+      "daily": "Every day",
+      "second": "Every 2 days",
+      "weekly": "Every week",
+      "help": "Make the team call repeat every day and look at Wednesday. Then choose that day and remove only it.",
+      "month": "The real app, with invented events. Its interface is in Portuguese. Each shade is a different calendar, and two of them come from Google.",
+      "monthAlt": "Cali’s month view for December 2026. Events from four calendars fill the days, among them a weekly team meeting, a weekly guitar lesson and a three-day design fair.",
+      "facts": {
+        "google": {
+          "name": "Google accounts",
+          "text": "Connect more than one. Each gets its own calendar, updated every 15 minutes."
+        },
+        "reminders": {
+          "name": "Email reminders",
+          "text": "From ten minutes to a day before an event starts."
+        },
+        "security": {
+          "name": "Security",
+          "text": "Google tokens are stored encrypted, sign-in attempts are limited and sensitive actions are logged."
+        }
+      }
+    },
+    "biopark": {
+      "title": "Biopark stock control",
+      "text": "Biopark Educação needed to know which equipment was free, which was on loan, where it was and who had it. Our team checked the screens and the database model with them as a Figma prototype, then built the system.",
+      "stack": "Java, Spring, MySQL, JavaScript",
+      "note": "Team project",
+      "link": "Code on GitLab",
+      "prototype": "The Figma prototype",
+      "prototypeAlt": "Prototype of the inventory screen: a table of lab equipment showing where each item is and whether it is on loan.",
+      "built": "The system we built",
+      "builtAlt": "The finished inventory screen: the same table, with buttons to import items and export a spreadsheet."
+    },
+    "reserva": {
+      "text": "A theatre booking program. Sold seats live in a binary tree, so finding one takes only a few checks, as long as the tree stays balanced.",
+      "stack": "C",
+      "board": "Theatre seats",
+      "front": "Stage",
+      "balance": "Balance the tree",
+      "help": "Choose a free seat to sell it, or a sold one to find it again."
+    },
+    "odinbook": {
+      "text": "A small social network with posts, likes, comments and friend requests.",
+      "stack": "Ruby on Rails, PostgreSQL"
+    },
+    "again": "Start over",
+    "strings": {
+      "map": {
+        "board": "Map. The arrow keys move you. Enter opens or closes the door beside you.",
+        "found": "Found: the walls, {doors} doors and {windows} windows.",
+        "help": "Open the door to the right of the blue token, then drag the token through it. The arrow keys and Enter work too.",
+        "enemies": [
+          "Goblin",
+          "Wolf",
+          "Ogre"
+        ],
+        "none": "There are {all} enemies on this map. Map Master would send you none of them.",
+        "some": "Map Master would send you {n} of the {all} enemies: {names}.",
+        "opened": "Door open.",
+        "closed": "Door closed.",
+        "blocked": "You can’t go that way.",
+        "nodoor": "No door beside you.",
+        "gm": "The game master gets all {all}. The bright area is what the player sees."
+      },
+      "sides": {
+        "line": "How much of the game master’s screen to show",
+        "shown": "{n}% game master"
+      },
+      "cali": {
+        "events": {
+          "call": "Team call",
+          "dentist": "Dentist",
+          "guitar": "Guitar"
+        },
+        "event": "{name}, {day}, {from} to {to}",
+        "remove": "Remove {day} only",
+        "once": "{name} happens once, on {day}.",
+        "series": "{name} happens {often}.",
+        "except": "{name} happens {often}, except this {days}. The rest of the series stays.",
+        "often": {
+          "1": "every day",
+          "2": "every 2 days",
+          "7": "every week"
+        },
+        "overlaps": "Overlaps another event",
+        "clash": "{name} overlaps {other} on {days}. Cali warns you, but the choice is yours."
+      },
+      "reserva": {
+        "free": "Seat {seat}, free. Sell it",
+        "sold": "Seat {seat}, sold. Find it",
+        "one": "Finding seat {seat} takes 1 check.",
+        "many": "Finding seat {seat} takes {n} checks.",
+        "better": "In a balanced tree it would take {best}."
+      }
+    }
+  },
+  "work": {
+    "title": "Work, Eduardo Longen Corrêa",
+    "description": "What Eduardo Longen Corrêa works on, the tools used, and how to get in touch.",
+    "heading": "Work",
+    "what": {
+      "title": "What I do",
+      "text": "I’m a full-stack developer in Toledo, Brazil. Most of my work is in Ruby on Rails and Angular, with solid experience in Java and relational databases. I care about clean code and clear architecture, and I’m currently going deeper into Rails and backend design."
+    },
+    "tools": {
+      "title": "Tools",
+      "text": "Ruby, Rails, Angular, TypeScript, JavaScript, Java, PostgreSQL, PL/SQL, Docker, Git"
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "The easiest way to reach me is",
+      "zone": "Toledo is three hours behind UTC."
+    },
+    "strings": {
+      "overlap": {
+        "some": "It’s {time} in Toledo. If we both work nine to six, we share {hours} hours a day.",
+        "one": "It’s {time} in Toledo. If we both work nine to six, we share one hour a day.",
+        "none": "It’s {time} in Toledo. Our working days don’t overlap, so we’d mostly work in writing."
+      }
+    }
+  }
+}

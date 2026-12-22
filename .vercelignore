@@ -1,0 +1,4 @@
+# Only needed to make the pages, not to serve them
+src
+test
+build.mjs

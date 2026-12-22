@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Shown at any address, so everything it needs is in this file. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found, Eduardo Longen Corrêa</title>
+<style>
+  body { margin: 0; min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 1rem; padding: 1.5rem; box-sizing: border-box; background: #fff; color: #1d1d1f; font: 1.0625rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  svg { width: min(26rem, 80vw); margin-bottom: 1.5rem; }
+  h1, p { margin: 0; font-size: inherit; }
+  a { color: inherit; text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 2px solid; outline-offset: 4px; border-radius: 2px; }
+  [lang="pt-BR"] { color: #6e6e73; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 360 104" aria-hidden="true">
+  <path d="M1 1h18v18h-18zM61 1h18v18h-18zM1 21h18v18h-18zM61 21h18v18h-18zM1 41h18v18h-18zM21 41h18v18h-18zM41 41h18v18h-18zM61 41h18v18h-18zM61 61h18v18h-18zM61 81h18v18h-18zM121 1h18v18h-18zM141 1h18v18h-18zM101 21h18v18h-18zM161 21h18v18h-18zM101 41h18v18h-18zM161 41h18v18h-18zM101 61h18v18h-18zM161 61h18v18h-18zM121 81h18v18h-18zM141 81h18v18h-18zM201 1h18v18h-18zM201 21h18v18h-18zM261 21h18v18h-18zM201 41h18v18h-18zM221 41h18v18h-18zM241 41h18v18h-18zM261 41h18v18h-18zM261 61h18v18h-18zM261 81h18v18h-18z" fill="#434347"/>
+  <rect x="-9" y="-9" width="18" height="18" fill="#434347" transform="translate(304 90) rotate(8)"/>
+  <circle cx="338" cy="87" r="13" fill="#0052cc"/>
+</svg>
+<h1>Page not found</h1>
+<p>It may have moved, or the address has a typo. <a class="home" href="/">Go to the home page</a></p>
+<p lang="pt-BR">Página não encontrada. <a class="home" href="/pt/">Ir para a página inicial</a></p>
+<script>
+  // GitHub Pages serves the site from a folder.
+  if (location.pathname.startsWith("/Elc/")) for (const a of document.querySelectorAll(".home")) a.href = "/Elc" + a.getAttribute("href");
+</script>
+</body>
+</html>

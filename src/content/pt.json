@@ -1,0 +1,208 @@
+{
+  "lang": "pt-BR",
+  "ogLocale": "pt_BR",
+  "otherLang": "en",
+  "otherName": "English",
+  "shareAlt": "O nome Eduardo Longen feito de blocos escuros, com uma pequena catapulta e uma bola azul apontadas para ele.",
+  "menu": {
+    "label": "Menu",
+    "open": "Abrir menu",
+    "close": "Fechar menu",
+    "portfolio": "Portfólio",
+    "work": "Trabalho"
+  },
+  "home": {
+    "title": "Eduardo Longen Corrêa, desenvolvimento full-stack",
+    "description": "Desenvolvimento full-stack em Toledo, Paraná, com Ruby on Rails, Angular e Java. Tem uma catapulta.",
+    "role": "Desenvolvimento full-stack.",
+    "how": "Mova a mira com as setas do teclado e aperte Enter para atirar no nome.",
+    "sound": "Som",
+    "choice": "Atirar com",
+    "catapult": "Catapulta",
+    "slingshot": "Estilingue",
+    "shoot": "Atirar",
+    "strings": {
+      "roles": [
+        "Desenvolvimento full-stack.",
+        "Ruby on Rails.",
+        "Angular.",
+        "Java."
+      ],
+      "hint": "Puxe para trás e solte"
+    }
+  },
+  "portfolio": {
+    "title": "Portfólio, Eduardo Longen Corrêa",
+    "description": "Map Master, Cali e outros projetos full-stack de Eduardo Longen Corrêa.",
+    "heading": "Portfólio",
+    "private": "Código privado",
+    "map": {
+      "text": "Uma mesa virtual onde grupos de RPG jogam campanhas inteiras online. Ela transforma a imagem de uma planta baixa em um mapa que funciona, e todo mundo na mesa o vê ao vivo. Quem decide o que cada jogador enxerga é o servidor: um inimigo fora de vista nunca chega ao navegador dele.",
+      "stack": "React, TypeScript, Konva, Node, Socket.IO, PostgreSQL, Docker. Testes unitários e de ponta a ponta rodam a cada push.",
+      "picture": "Planta baixa da casa de um farol: uma entrada, um quarto, uma sala grande e uma torre redonda.",
+      "find": "Encontrar as paredes",
+      "before": "Isto é só uma imagem. Ela não sabe o que é uma parede.",
+      "replay": "O Map Master já leu este desenho. O botão repete o que ele encontrou.",
+      "view": "Ver o mapa como",
+      "player": "Jogador",
+      "gm": "Mestre",
+      "gmAlt": "A tela do mestre no Map Master: o farol inteiro, com todas as salas, inimigos e anotações à mão, a ordem do combate no topo e o chat com uma rolagem secreta.",
+      "playerAlt": "A tela do jogador no mesmo momento: só a entrada e o que aparece por duas portas abertas. O resto está escuro, e a rolagem secreta não aparece no chat.",
+      "sides": "O aplicativo de verdade, duas telas, o mesmo momento. O jogador não recebe os inimigos escondidos, as anotações à mão nem a rolagem secreta.",
+      "facts": {
+        "editor": {
+          "name": "Editor de mapas",
+          "text": "14 terrenos e 18 objetos para desenhar, além de paredes, portas e janelas em qualquer formato."
+        },
+        "sheets": {
+          "name": "Fichas de personagem",
+          "text": "Importadas de uma planilha, editadas dentro das regras do jogo e roladas direto da ficha."
+        },
+        "combat": {
+          "name": "Combate",
+          "text": "Coloca todos em ordem e mostra de quem é a vez, sem entregar um inimigo escondido."
+        },
+        "dice": {
+          "name": "Dados",
+          "text": "Dados em 3D que caem na tela de todos. O mestre também pode rolar em segredo."
+        },
+        "handouts": {
+          "name": "Documentos",
+          "text": "Uma carta ou um retrato, para a mesa toda ou para um só jogador."
+        },
+        "floors": {
+          "name": "Escadas",
+          "text": "Pise nelas e você muda de andar. Sua tela vai junto."
+        }
+      }
+    },
+    "cali": {
+      "text": "Uma agenda que junta várias contas Google e os seus próprios eventos em um só lugar. Os eventos podem se repetir, pular um dia só e avisar você por e-mail, e a Cali avisa quando dois deles batem.",
+      "stack": "Rails 8, Hotwire, Tailwind CSS, PostgreSQL, Sidekiq, Redis. Testes e verificações de segurança rodam a cada push.",
+      "board": "Agenda, de segunda a sexta",
+      "week": "Semana",
+      "this": "Esta semana",
+      "next": "Próxima semana",
+      "repeat": "Repete",
+      "never": "Nunca",
+      "daily": "Todo dia",
+      "second": "A cada 2 dias",
+      "weekly": "Toda semana",
+      "help": "Faça a reunião se repetir todo dia e veja a quarta-feira. Depois escolha esse dia e remova só ele.",
+      "month": "O aplicativo de verdade, com eventos inventados. Cada tom é um calendário diferente, e dois deles vêm do Google.",
+      "monthAlt": "A vista de mês da Cali em dezembro de 2026. Eventos de quatro calendários ocupam os dias, entre eles uma reunião de equipe semanal, uma aula de violão semanal e uma feira de design de três dias.",
+      "facts": {
+        "google": {
+          "name": "Contas Google",
+          "text": "Conecte mais de uma. Cada uma ganha seu próprio calendário, atualizado a cada 15 minutos."
+        },
+        "reminders": {
+          "name": "Lembretes por e-mail",
+          "text": "De dez minutos a um dia antes de o evento começar."
+        },
+        "security": {
+          "name": "Segurança",
+          "text": "Os tokens do Google ficam criptografados, as tentativas de login são limitadas e as ações sensíveis ficam registradas."
+        }
+      }
+    },
+    "biopark": {
+      "title": "Controle de estoque do Biopark",
+      "text": "O Biopark Educação precisava saber quais equipamentos estavam livres, quais estavam emprestados, onde estavam e com quem. Nossa equipe validou as telas e o modelo do banco com eles em um protótipo no Figma e depois construiu o sistema.",
+      "stack": "Java, Spring, MySQL, JavaScript",
+      "note": "Projeto em equipe",
+      "link": "Código no GitLab",
+      "prototype": "O protótipo no Figma",
+      "prototypeAlt": "Protótipo da tela de inventário: uma tabela de equipamentos de laboratório mostrando onde cada item está e se está emprestado.",
+      "built": "O sistema que construímos",
+      "builtAlt": "A tela de inventário pronta: a mesma tabela, com botões para importar itens e gerar uma planilha."
+    },
+    "reserva": {
+      "text": "Um programa de reservas para teatro. As poltronas vendidas ficam em uma árvore binária, então achar uma delas leva poucas comparações, desde que a árvore esteja balanceada.",
+      "stack": "C",
+      "board": "Poltronas do teatro",
+      "front": "Palco",
+      "balance": "Balancear a árvore",
+      "help": "Escolha uma poltrona livre para vender, ou uma vendida para encontrar de novo."
+    },
+    "odinbook": {
+      "text": "Uma pequena rede social com posts, curtidas, comentários e pedidos de amizade.",
+      "stack": "Ruby on Rails, PostgreSQL"
+    },
+    "again": "Recomeçar",
+    "strings": {
+      "map": {
+        "board": "Mapa. As setas do teclado movem você. Enter abre ou fecha a porta ao seu lado.",
+        "found": "Encontrado: as paredes, {doors} portas e {windows} janelas.",
+        "help": "Abra a porta à direita da peça azul e arraste a peça por ela. As setas e o Enter do teclado também funcionam.",
+        "enemies": [
+          "Goblin",
+          "Lobo",
+          "Ogro"
+        ],
+        "none": "Há {all} inimigos neste mapa. O Map Master não enviaria nenhum para você.",
+        "some": "O Map Master enviaria {n} dos {all} inimigos para você: {names}.",
+        "opened": "Porta aberta.",
+        "closed": "Porta fechada.",
+        "blocked": "Não dá para ir por aí.",
+        "nodoor": "Não há porta ao seu lado.",
+        "gm": "O mestre recebe todos os {all}. A área clara é o que o jogador vê."
+      },
+      "sides": {
+        "line": "Quanto da tela do mestre mostrar",
+        "shown": "{n}% mestre"
+      },
+      "cali": {
+        "events": {
+          "call": "Reunião",
+          "dentist": "Dentista",
+          "guitar": "Violão"
+        },
+        "event": "{name}, {day}, das {from} às {to}",
+        "remove": "Remover só {day}",
+        "once": "{name} acontece uma vez, na {day}.",
+        "series": "{name} acontece {often}.",
+        "except": "{name} acontece {often}, menos nesta {days}. O resto da série continua.",
+        "often": {
+          "1": "todo dia",
+          "2": "a cada 2 dias",
+          "7": "toda semana"
+        },
+        "overlaps": "Bate com outro evento",
+        "clash": "{name} bate com {other} na {days}. A Cali avisa, mas a escolha é sua."
+      },
+      "reserva": {
+        "free": "Poltrona {seat}, livre. Vender",
+        "sold": "Poltrona {seat}, vendida. Encontrar",
+        "one": "Encontrar a poltrona {seat} leva 1 comparação.",
+        "many": "Encontrar a poltrona {seat} leva {n} comparações.",
+        "better": "Em uma árvore balanceada levaria {best}."
+      }
+    }
+  },
+  "work": {
+    "title": "Trabalho, Eduardo Longen Corrêa",
+    "description": "No que Eduardo Longen Corrêa trabalha, com quais ferramentas e como entrar em contato.",
+    "heading": "Trabalho",
+    "what": {
+      "title": "O que eu faço",
+      "text": "Trabalho com desenvolvimento full-stack em Toledo, no Paraná, principalmente em Ruby on Rails e Angular, com boa experiência em Java e bancos de dados relacionais. Gosto de código limpo e arquitetura clara, e hoje estou me aprofundando em Rails e backend."
+    },
+    "tools": {
+      "title": "Ferramentas",
+      "text": "Ruby, Rails, Angular, TypeScript, JavaScript, Java, PostgreSQL, PL/SQL, Docker, Git"
+    },
+    "contact": {
+      "title": "Contato",
+      "text": "O jeito mais fácil de falar comigo é pelo",
+      "zone": "Toledo está três horas atrás do UTC."
+    },
+    "strings": {
+      "overlap": {
+        "some": "Agora são {time} em Toledo. Se nós dois trabalhamos das nove às seis, temos {hours} horas em comum por dia.",
+        "one": "Agora são {time} em Toledo. Se nós dois trabalhamos das nove às seis, temos uma hora em comum por dia.",
+        "none": "Agora são {time} em Toledo. Nossos horários não se cruzam, então trabalharíamos mais por escrito."
+      }
+    }
+  }
+}

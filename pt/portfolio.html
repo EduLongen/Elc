@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio, Eduardo Longen Corrêa</title>
+<meta name="description" content="Map Master, Cali e outros projetos full-stack de Eduardo Longen Corrêa.">
+<link rel="canonical" href="https://eduardolongen.vercel.app/pt/portfolio.html">
+<link rel="alternate" hreflang="en" href="https://eduardolongen.vercel.app/portfolio.html">
+<link rel="alternate" hreflang="pt" href="https://eduardolongen.vercel.app/pt/portfolio.html">
+<link rel="alternate" hreflang="x-default" href="https://eduardolongen.vercel.app/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfólio, Eduardo Longen Corrêa">
+<meta property="og:description" content="Map Master, Cali e outros projetos full-stack de Eduardo Longen Corrêa.">
+<meta property="og:url" content="https://eduardolongen.vercel.app/pt/portfolio.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://eduardolongen.vercel.app/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O nome Eduardo Longen feito de blocos escuros, com uma pequena catapulta e uma bola azul apontadas para ele.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="module" src="../assets/js/menu.js"></script>
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="../assets/js/portfolio.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="./">Eduardo Longen Corrêa</a>
+  <button class="menu-open" type="button" aria-haspopup="dialog" aria-label="Abrir menu" hidden><i></i><i></i></button>
+  <noscript><a href="portfolio.html">Portfólio</a> <a href="work.html">Trabalho</a> <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn</a></noscript>
+</header>
+
+<dialog class="menu" aria-label="Menu">
+  <div class="menu-top">
+    <a href="../portfolio.html" hreflang="en" lang="en">English</a>
+    <button class="menu-close" type="button" aria-label="Fechar menu" autofocus><i></i><i></i></button>
+  </div>
+  <nav>
+    <div>
+      <a href="portfolio.html">Portfólio.</a>
+      <a href="work.html">Trabalho.</a>
+    </div>
+    <div>
+      <a href="https://www.linkedin.com/in/eduardolongencorr%C3%AAa/">LinkedIn.</a>
+      <a href="https://github.com/EduLongen">GitHub.</a>
+    </div>
+  </nav>
+</dialog>
+<main>
+  <h1>Portfólio</h1>
+
+  <article>
+    <h2>Map Master</h2>
+    <div>
+      <p>Uma mesa virtual onde grupos de RPG jogam campanhas inteiras online. Ela transforma a imagem de uma planta baixa em um mapa que funciona, e todo mundo na mesa o vê ao vivo. Quem decide o que cada jogador enxerga é o servidor: um inimigo fora de vista nunca chega ao navegador dele.</p>
+      <p class="small">React, TypeScript, Konva, Node, Socket.IO, PostgreSQL, Docker. Testes unitários e de ponta a ponta rodam a cada push.<br>Código privado</p>
+    </div>
+    <figure class="demo" id="map" hidden>
+      <div class="map" role="img" aria-label="Planta baixa da casa de um farol: uma entrada, um quarto, uma sala grande e uma torre redonda."></div>
+      <figcaption>
+        <button class="pill" type="button">Encontrar as paredes</button>
+        <fieldset class="switch" hidden>
+          <legend class="unseen">Ver o mapa como</legend>
+          <label><input class="unseen" type="radio" name="view" value="player" autocomplete="off" checked>Jogador</label>
+          <label><input class="unseen" type="radio" name="view" value="gm" autocomplete="off">Mestre</label>
+        </fieldset>
+        <p role="status">Isto é só uma imagem. Ela não sabe o que é uma parede.</p>
+        <p class="small help">O Map Master já leu este desenho. O botão repete o que ele encontrou.</p>
+      </figcaption>
+    </figure>
+    <figure class="compare" id="sides">
+      <div class="sides">
+        <img src="../assets/img/map-master-gm.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="A tela do mestre no Map Master: o farol inteiro, com todas as salas, inimigos e anotações à mão, a ordem do combate no topo e o chat com uma rolagem secreta.">
+        <img src="../assets/img/map-master-player.webp" width="2000" height="1178" loading="lazy" draggable="false" alt="A tela do jogador no mesmo momento: só a entrada e o que aparece por duas portas abertas. O resto está escuro, e a rolagem secreta não aparece no chat.">
+      </div>
+      <figcaption>
+        <strong>Mestre</strong>
+        <strong>Jogador</strong>
+        <p>O aplicativo de verdade, duas telas, o mesmo momento. O jogador não recebe os inimigos escondidos, as anotações à mão nem a rolagem secreta.</p>
+      </figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Editor de mapas</dt><dd>14 terrenos e 18 objetos para desenhar, além de paredes, portas e janelas em qualquer formato.</dd></div>
+      <div><dt>Fichas de personagem</dt><dd>Importadas de uma planilha, editadas dentro das regras do jogo e roladas direto da ficha.</dd></div>
+      <div><dt>Combate</dt><dd>Coloca todos em ordem e mostra de quem é a vez, sem entregar um inimigo escondido.</dd></div>
+      <div><dt>Dados</dt><dd>Dados em 3D que caem na tela de todos. O mestre também pode rolar em segredo.</dd></div>
+      <div><dt>Documentos</dt><dd>Uma carta ou um retrato, para a mesa toda ou para um só jogador.</dd></div>
+      <div><dt>Escadas</dt><dd>Pise nelas e você muda de andar. Sua tela vai junto.</dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <h2>Cali</h2>
+    <div>
+      <p>Uma agenda que junta várias contas Google e os seus próprios eventos em um só lugar. Os eventos podem se repetir, pular um dia só e avisar você por e-mail, e a Cali avisa quando dois deles batem.</p>
+      <p class="small">Rails 8, Hotwire, Tailwind CSS, PostgreSQL, Sidekiq, Redis. Testes e verificações de segurança rodam a cada push.<br>Código privado</p>
+    </div>
+    <figure class="demo" id="cali" hidden>
+      <div class="week" role="group" aria-label="Agenda, de segunda a sexta"><div class="week-grid"></div></div>
+      <figcaption>
+        <fieldset class="switch">
+          <legend class="unseen">Semana</legend>
+          <label><input class="unseen" type="radio" name="week" value="0" autocomplete="off" checked>Esta semana</label>
+          <label><input class="unseen" type="radio" name="week" value="1" autocomplete="off">Próxima semana</label>
+        </fieldset>
+        <div class="tools">
+          <strong class="chosen"></strong>
+          <label>Repete
+            <select autocomplete="off">
+              <option value="0">Nunca</option>
+              <option value="1">Todo dia</option>
+              <option value="2">A cada 2 dias</option>
+              <option value="7">Toda semana</option>
+            </select>
+          </label>
+          <button class="remove link" type="button" hidden></button>
+        </div>
+        <p role="status"></p>
+        <p class="small">Faça a reunião se repetir todo dia e veja a quarta-feira. Depois escolha esse dia e remova só ele. <button class="again link" type="button">Recomeçar</button></p>
+      </figcaption>
+    </figure>
+    <figure class="screen">
+      <img src="../assets/img/cali-month.webp" width="2000" height="1219" loading="lazy" alt="A vista de mês da Cali em dezembro de 2026. Eventos de quatro calendários ocupam os dias, entre eles uma reunião de equipe semanal, uma aula de violão semanal e uma feira de design de três dias.">
+      <figcaption class="small">O aplicativo de verdade, com eventos inventados. Cada tom é um calendário diferente, e dois deles vêm do Google.</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Contas Google</dt><dd>Conecte mais de uma. Cada uma ganha seu próprio calendário, atualizado a cada 15 minutos.</dd></div>
+      <div><dt>Lembretes por e-mail</dt><dd>De dez minutos a um dia antes de o evento começar.</dd></div>
+      <div><dt>Segurança</dt><dd>Os tokens do Google ficam criptografados, as tentativas de login são limitadas e as ações sensíveis ficam registradas.</dd></div>
+    </dl>
+  </article>
+
+  <article>
+    <h2>Controle de estoque do Biopark</h2>
+    <div>
+      <p>O Biopark Educação precisava saber quais equipamentos estavam livres, quais estavam emprestados, onde estavam e com quem. Nossa equipe validou as telas e o modelo do banco com eles em um protótipo no Figma e depois construiu o sistema.</p>
+      <p class="small">Java, Spring, MySQL, JavaScript<br>Projeto em equipe. <a href="https://gitlab.com/grupo01ads3/controledeestoque">Código no GitLab</a></p>
+    </div>
+    <div class="pair">
+      <figure>
+        <img src="../assets/img/biopark-prototype.webp" width="1360" height="704" loading="lazy" alt="Protótipo da tela de inventário: uma tabela de equipamentos de laboratório mostrando onde cada item está e se está emprestado.">
+        <figcaption class="small">O protótipo no Figma</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/biopark-built.webp" width="1360" height="704" loading="lazy" alt="A tela de inventário pronta: a mesma tabela, com botões para importar itens e gerar uma planilha.">
+        <figcaption class="small">O sistema que construímos</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article>
+    <h2>Reserva Cênica</h2>
+    <div>
+      <p>Um programa de reservas para teatro. As poltronas vendidas ficam em uma árvore binária, então achar uma delas leva poucas comparações, desde que a árvore esteja balanceada.</p>
+      <p class="small">C</p>
+    </div>
+    <figure class="demo" id="reserva" hidden>
+      <div class="hall">
+        <div class="seats" role="group" aria-label="Poltronas do teatro"></div>
+        <p class="front small" aria-hidden="true">Palco</p>
+      </div>
+      <div class="tree"></div>
+      <figcaption>
+        <p role="status"></p>
+        <button class="balance pill" type="button">Balancear a árvore</button>
+        <p class="small">Escolha uma poltrona livre para vender, ou uma vendida para encontrar de novo. <button class="again link" type="button">Recomeçar</button></p>
+      </figcaption>
+    </figure>
+  </article>
+
+  <article>
+    <h2><a href="https://github.com/EduLongen/Odinbook">Odinbook</a></h2>
+    <div>
+      <p>Uma pequena rede social com posts, curtidas, comentários e pedidos de amizade.</p>
+      <p class="small">Ruby on Rails, PostgreSQL</p>
+    </div>
+  </article>
+</main>
+<script type="application/json" id="strings">{"map":{"board":"Mapa. As setas do teclado movem você. Enter abre ou fecha a porta ao seu lado.","found":"Encontrado: as paredes, {doors} portas e {windows} janelas.","help":"Abra a porta à direita da peça azul e arraste a peça por ela. As setas e o Enter do teclado também funcionam.","enemies":["Goblin","Lobo","Ogro"],"none":"Há {all} inimigos neste mapa. O Map Master não enviaria nenhum para você.","some":"O Map Master enviaria {n} dos {all} inimigos para você: {names}.","opened":"Porta aberta.","closed":"Porta fechada.","blocked":"Não dá para ir por aí.","nodoor":"Não há porta ao seu lado.","gm":"O mestre recebe todos os {all}. A área clara é o que o jogador vê."},"sides":{"line":"Quanto da tela do mestre mostrar","shown":"{n}% mestre"},"cali":{"events":{"call":"Reunião","dentist":"Dentista","guitar":"Violão"},"event":"{name}, {day}, das {from} às {to}","remove":"Remover só {day}","once":"{name} acontece uma vez, na {day}.","series":"{name} acontece {often}.","except":"{name} acontece {often}, menos nesta {days}. O resto da série continua.","often":{"1":"todo dia","2":"a cada 2 dias","7":"toda semana"},"overlaps":"Bate com outro evento","clash":"{name} bate com {other} na {days}. A Cali avisa, mas a escolha é sua."},"reserva":{"free":"Poltrona {seat}, livre. Vender","sold":"Poltrona {seat}, vendida. Encontrar","one":"Encontrar a poltrona {seat} leva 1 comparação.","many":"Encontrar a poltrona {seat} leva {n} comparações.","better":"Em uma árvore balanceada levaria {best}."}}</script>
+</body>
+</html>

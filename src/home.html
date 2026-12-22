@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+{{> head}}
+<meta name="theme-color" content="#ffffff">
+<script type="module" src="{{base}}assets/js/home.js"></script>
+</head>
+<body class="home">
+{{> bar}}
+<main class="stage">
+  <button id="sound" type="button" aria-pressed="true" aria-label="{{page.sound}}" title="{{page.sound}}" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3L11.5 18V6L7 9.5z"/><path class="on" d="M15 9.2a4 4 0 0 1 0 5.6M17.6 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="off" d="m15.5 9.7 4.6 4.6m0-4.6-4.6 4.6"/></svg>
+  </button>
+  <h1>Eduardo Longen<span> Corrêa</span></h1>
+  <p id="role" aria-live="polite">{{page.role}}</p>
+  <p id="hint" aria-hidden="true" hidden>{{page.strings.hint}}</p>
+  <fieldset id="choice" class="switch" hidden>
+    <legend class="unseen">{{page.choice}}</legend>
+    <label title="{{page.catapult}}">
+      <input class="unseen" type="radio" name="weapon" value="catapult" autocomplete="off" checked>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 15h17M14.5 15 7.4 7.4M14.5 15l3-7"/><circle cx="7.5" cy="18.5" r="2.2"/><circle cx="16.5" cy="18.5" r="2.2"/><circle class="full" cx="5.8" cy="5.8" r="2.6"/></svg>
+      <span class="unseen">{{page.catapult}}</span>
+    </label>
+    <label title="{{page.slingshot}}">
+      <input class="unseen" type="radio" name="weapon" value="slingshot" autocomplete="off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 4.5V8a6.5 6.5 0 0 0 13 0V4.5M12 14.5V21M5.5 6.5h13"/><circle class="full" cx="12" cy="6.5" r="2.6"/></svg>
+      <span class="unseen">{{page.slingshot}}</span>
+    </label>
+  </fieldset>
+  <button id="shoot" type="button" aria-describedby="how" hidden>{{page.shoot}}</button>
+  <span id="how" class="unseen">{{page.how}}</span>
+</main>
+<script type="application/json" id="strings">{{{strings}}}</script>
+</body>
+</html>
